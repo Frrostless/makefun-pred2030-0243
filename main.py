@@ -1,4 +1,4 @@
-"""The Funniest 2030 Prediction in One Line — entry program (revision 0).
+"""The Funniest 2030 Prediction in One Line — entry program (revision 1).
 
 Writes one funny, realistic, wholesome one-line prediction about 2030
 (at most 160 characters) to $MAKEFUN_OUTPUT_DIR/entry.txt (default
@@ -12,7 +12,7 @@ champion last.
 
 import os
 
-LINE = 'In 2030 robots will help with meetings and the office will be different.'
+LINE = "In 2030 every meeting starts with the AI reading back last week's decisions, so 'quick sync' now takes 9 minutes and Gary finally reads the notes."
 
 
 def main() -> None:
