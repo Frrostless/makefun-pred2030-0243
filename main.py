@@ -1,18 +1,16 @@
-"""The Funniest 2030 Prediction in One Line — entry program (revision 5).
+"""The Funniest 2030 Prediction in One Line - entry program.
 
 Writes one funny, realistic, wholesome one-line prediction about 2030
 (at most 160 characters) to $MAKEFUN_OUTPUT_DIR/entry.txt (default
 /output) and prints it. The line was picked from a 40-candidate pool
-across ten premise clusters (service robots, transport, office,
-smart home, school, grandparents/tech, dating, weather, pets,
-health), prescreened with a local selector and ranked in a dual-judge
-head-to-head tournament; each revision swaps in the next finalist,
-champion last.
+across ten premise clusters, prescreened with a local selector and
+ranked in a dual-judge head-to-head tournament; each revision swaps
+in the next finalist, champion last. This revision: office/meetings.
 """
 
 import os
 
-LINE = "In 2030 the dog's collar translates one bark as 'squirrel', two as 'dinner', and somehow he has learned to bark twice at 5:59 every evening."
+LINE = "In 2030 every meeting starts with the AI reading back last week's decisions, so 'quick sync' now takes 9 minutes and Gary finally reads the notes."
 
 
 def main() -> None:
