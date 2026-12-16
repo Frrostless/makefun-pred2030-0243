@@ -5,12 +5,12 @@ Writes one funny, realistic, wholesome one-line prediction about 2030
 /output) and prints it. The line was picked from a 40-candidate pool
 across ten premise clusters, prescreened with a local selector and
 ranked in a dual-judge head-to-head tournament; each revision swaps
-in the next finalist, champion last. This revision: service robot.
+in the next finalist, champion last. This revision: neighbour tech support.
 """
 
 import os
 
-LINE = "In 2030, the robot barista knows my name, my order, and that 'one more coffee' at 4:40 p.m. means it should quietly slide a glass of water over first."
+LINE = "In 2030 tech support is my 78-year-old neighbour fixing my router, because she ran the street's mesh network and charges one slice of cake per visit."
 
 
 def main() -> None:
