@@ -5,12 +5,12 @@ Writes one funny, realistic, wholesome one-line prediction about 2030
 /output) and prints it. The line was picked from a 40-candidate pool
 across ten premise clusters, prescreened with a local selector and
 ranked in a dual-judge head-to-head tournament; each revision swaps
-in the next finalist, champion last. This revision: family group chat.
+in the next finalist, champion last. This revision: dog collar champion.
 """
 
 import os
 
-LINE = "The 2030 family group chat has an AI that summarises 214 messages into 'Sunday lunch, bring salad', and Mum still replies to every single one."
+LINE = "In 2030 the dog's collar translates one bark as 'squirrel', two as 'dinner', and somehow he has learned to bark twice at 5:59 every evening."
 
 
 def main() -> None:
