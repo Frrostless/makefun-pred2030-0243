@@ -10,7 +10,7 @@ in 2030, at most 160 characters. The line was chosen from a
 local selector and ranked in a dual-judge head-to-head tournament;
 five finalists are committed as successive revisions, champion last.
 
-Current revision: 4 (line length 142 characters).
+Current revision: 5 (line length 140 characters).
 
 ## Run it
 
