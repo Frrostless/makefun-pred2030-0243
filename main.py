@@ -8,12 +8,19 @@ challenger from a fresh six-candidate pool (grandma / family-chat /
 smart-home clusters, named second person plus a clock anchor),
 picked by dual-judge head-to-head in both orders against the
 champion, where it won all four verdicts with no position bias:
-Mrs. Patel's doorbell and its maternal-warning tail line.
+Mrs. Patel's doorbell and its maternal-warning tail line. That
+doorbell line then scored 67.10% in round 2 (#30/4546). This
+final-window revision is a fresh smart-home challenger from an
+eight-candidate pool in the same converged cluster (named second
+person, clock anchor, counted evidence), picked by dual-judge
+head-to-head in both orders against the doorbell line, where it
+won all four verdicts with no position bias: Aunt Rosa's robot
+vacuum reporting Uncle Leo's biscuits.
 """
 
 import os
 
-LINE = "In 2030 Mrs. Patel's doorbell tells parcels 'leave it', neighbours 'come in', and her son at 11:48 p.m. 'your mother knows — bring flowers.'"
+LINE = "In 2030 Aunt Rosa's robot vacuum dodges chairs, maps crumbs, and at 9:26 p.m. parks by Uncle Leo's slippers with a report: '3 biscuits. Again.'"
 
 
 def main() -> None:
